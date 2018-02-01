@@ -1,5 +1,3 @@
-# blockchain-explorer最新版本(1.0.1)
-
 最新版本的blockchian-explorer主要做了以下更新
 
 - 修复了一些bug
