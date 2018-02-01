@@ -9,3 +9,16 @@
 ## 组织视图模块
 
 ![](https://github.com/robertfeng1980/gitresource/blob/master/b1.png)
+
+## Channel视图模块
+
+![](https://github.com/robertfeng1980/gitresource/blob/master/b2.png)
+
+## peer视图模块
+
+![](https://github.com/robertfeng1980/gitresource/blob/master/b3.png)
+
+操作视频
+
+https://youtu.be/Mni0PrxdgiU
+
